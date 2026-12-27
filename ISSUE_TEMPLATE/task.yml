@@ -1,0 +1,22 @@
+name: Task
+about: Implementation task from an OpenSpec change (agent or human)
+labels: []
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Task
+      description: What needs to be built (from openspec/changes/.../tasks.md)
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Definition of done / verification
+    validations:
+      required: true
+  - type: input
+    id: change
+    attributes:
+      label: OpenSpec change id
+      placeholder: e.g. add-mlp-core

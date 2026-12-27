@@ -1,0 +1,14 @@
+name: Feature proposal
+about: New capability or behavior (needs an OpenSpec change before code)
+labels: [product]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed behavior
